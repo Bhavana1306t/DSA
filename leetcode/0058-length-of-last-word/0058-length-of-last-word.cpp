@@ -7,7 +7,7 @@ public:
             if(s[i] != ' ') {
                 count++;
             }
-            else {
+            else {     //if char is space and count > 0 
                 if(count > 0) {        
                     last = count;
                     count = 0;
