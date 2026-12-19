@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0001-two-sum) |
 | [0136-single-number](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0136-single-number) |
+| [0735-asteroid-collision](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 ## Hash Table
 |  |
 | ------- |
@@ -18,4 +19,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0136-single-number) |
+## Stack
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0735-asteroid-collision) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
