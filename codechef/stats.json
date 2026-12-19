@@ -1,6 +1,15 @@
 {
   "codechef": {
     "shas": {
+      "Programming - Squid Game - Piggy Bank": {
+        "category": "star1",
+        "date": "2026-12-19T08:34:08.820Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "SQUIDBANK - Welcome to the CodeChef AI Tutor": {
         "category": "star1",
         "date": "2026-12-19T08:33:15.778Z",
@@ -10,18 +19,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "Programming - Squid Game - Piggy Bank": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "AFLMON - AFLMON": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-19T08:34:08.820Z"
+        "displayText": "Beginner",
+        "date": "2026-12-19T08:36:45.758Z"
       }
     },
-    "solved": 2,
-    "star1": 2,
+    "solved": 3,
+    "star1": 3,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
