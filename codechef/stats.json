@@ -1,0 +1,29 @@
+{
+  "codechef": {
+    "shas": {
+      "SQUIDBANK - Welcome to the CodeChef AI Tutor": {
+        "category": "star1",
+        "date": "2026-12-19T08:33:15.778Z",
+        "difficulty": "Difficulty:156",
+        "displayText": "Difficulty:156",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
+      "Programming - Squid Game - Piggy Bank": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
+        "category": "star1",
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-19T08:34:08.820Z"
+      }
+    },
+    "solved": 2,
+    "star1": 2,
+    "star2_3": 0,
+    "star4_5": 0,
+    "star6_7": 0
+  }
+}
