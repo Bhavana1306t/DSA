@@ -10,6 +10,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "Programming - Power Badges": {
+        "category": "star1",
+        "date": "2026-12-19T08:36:53.192Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Squid Game - Piggy Bank": {
         "category": "star1",
         "date": "2026-12-19T08:34:08.820Z",
@@ -28,18 +37,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "Programming - Power Badges": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
+      "ACCESS - ACCESS": {
+        "difficulty": "Difficulty:1096",
+        "rating": null,
+        "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-19T08:36:53.192Z"
+        "displayText": "Difficulty:1096",
+        "date": "2026-12-20T08:33:03.609Z"
       }
     },
-    "solved": 4,
-    "star1": 4,
+    "solved": 5,
+    "star1": 5,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
