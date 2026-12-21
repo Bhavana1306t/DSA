@@ -28,6 +28,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "CONCATPAL - Explained Solutions": {
+        "category": "star1",
+        "date": "2026-12-21T09:51:54.553Z",
+        "difficulty": "Difficulty:1520",
+        "displayText": "Difficulty:1520",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "Programming - Concat Palindrome": {
         "category": "star1",
         "date": "2026-12-21T09:49:47.670Z",
@@ -64,18 +73,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "CONCATPAL - Explained Solutions": {
-        "difficulty": "Difficulty:1520",
+      "DISRUN - DISRUN": {
+        "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty:1520",
-        "date": "2026-12-21T09:51:54.553Z"
+        "displayText": "Beginner",
+        "date": "2026-12-21T14:28:11.747Z"
       }
     },
-    "solved": 8,
-    "star1": 8,
+    "solved": 9,
+    "star1": 9,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
