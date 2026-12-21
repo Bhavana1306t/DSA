@@ -1,6 +1,15 @@
 {
   "codechef": {
     "shas": {
+      "ACCESS - ACCESS": {
+        "category": "star1",
+        "date": "2026-12-20T08:33:03.609Z",
+        "difficulty": "Difficulty:1096",
+        "displayText": "Difficulty:1096",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "AFLMON - AFLMON": {
         "category": "star1",
         "date": "2026-12-19T08:36:45.758Z",
@@ -37,18 +46,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "ACCESS - ACCESS": {
-        "difficulty": "Difficulty:1096",
+      "CONCATPAL - CONCATPAL": {
+        "difficulty": "Difficulty:1520",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty:1096",
-        "date": "2026-12-20T08:33:03.609Z"
+        "displayText": "Difficulty:1520",
+        "date": "2026-12-21T09:49:41.228Z"
       }
     },
-    "solved": 5,
-    "star1": 5,
+    "solved": 6,
+    "star1": 6,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
