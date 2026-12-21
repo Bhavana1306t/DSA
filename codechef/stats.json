@@ -37,6 +37,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "DISRUN - DISRUN": {
+        "category": "star1",
+        "date": "2026-12-21T14:28:11.747Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "Programming - Concat Palindrome": {
         "category": "star1",
         "date": "2026-12-21T09:49:47.670Z",
@@ -73,18 +82,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "DISRUN - DISRUN": {
+      "VOWUN - VOWUN": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-21T14:28:11.747Z"
+        "date": "2026-12-21T14:31:03.572Z"
       }
     },
-    "solved": 9,
-    "star1": 9,
+    "solved": 10,
+    "star1": 10,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
