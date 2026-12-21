@@ -28,6 +28,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "Programming - Concat Palindrome": {
+        "category": "star1",
+        "date": "2026-12-21T09:49:47.670Z",
+        "difficulty": "4",
+        "displayText": "4 (Beginner)",
+        "rating": 4,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Power Badges": {
         "category": "star1",
         "date": "2026-12-19T08:36:53.192Z",
@@ -55,18 +64,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "Programming - Concat Palindrome": {
-        "difficulty": "4",
-        "rating": 4,
-        "stars": "0★",
+      "CONCATPAL - Explained Solutions": {
+        "difficulty": "Difficulty:1520",
+        "rating": null,
+        "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "4 (Beginner)",
-        "date": "2026-12-21T09:49:47.670Z"
+        "displayText": "Difficulty:1520",
+        "date": "2026-12-21T09:51:54.553Z"
       }
     },
-    "solved": 7,
-    "star1": 7,
+    "solved": 8,
+    "star1": 8,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
