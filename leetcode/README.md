@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0125-valid-palindrome) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0283-move-zeroes) |
 ## Sorting
 |  |
