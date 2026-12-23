@@ -19,6 +19,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "BROKENKEYS - BROKENKEYS": {
+        "category": "star1",
+        "date": "2026-12-23T15:20:38.944Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CONCATPAL - CONCATPAL": {
         "category": "star1",
         "date": "2026-12-21T09:49:41.228Z",
@@ -145,18 +154,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "BROKENKEYS - BROKENKEYS": {
+      "ERASEBLOCKS - ERASEBLOCKS": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T15:20:38.944Z"
+        "date": "2026-12-23T15:56:41.435Z"
       }
     },
-    "solved": 17,
-    "star1": 17,
+    "solved": 18,
+    "star1": 18,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
