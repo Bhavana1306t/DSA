@@ -1,10 +1,10 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        int ans = 0;
-        for(int i = 0; i < nums.size(); i++) {
-            ans = ans ^ nums[i];//XOR - every duplicate pair becomes 0,only single num remains
-        }
-        return ans;
+        if(nums.size() == 1) return nums[0];
+        unordered_map<int, int> mpp;
+        for(int i=0; i<nums.size(); i++) mpp[nums[i]]++;
+        for(auto i: mpp) if(i.second == 1) return i.first;
+        return 1;
     }
 };
