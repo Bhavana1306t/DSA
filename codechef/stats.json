@@ -55,6 +55,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "ERASEBLOCKS - ERASEBLOCKS": {
+        "category": "star1",
+        "date": "2026-12-23T15:56:41.435Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "FRIMEET - FRIMEET": {
         "category": "star1",
         "date": "2026-12-22T08:56:11.673Z",
@@ -154,18 +163,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "ERASEBLOCKS - ERASEBLOCKS": {
-        "difficulty": "Beginner",
+      "NEWPIECE - NEWPIECE": {
+        "difficulty": "Difficulty:1216",
         "rating": null,
         "stars": "1★",
-        "tier": "1★ Beginner Level",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-23T15:56:41.435Z"
+        "displayText": "Difficulty:1216",
+        "date": "2026-12-25T18:08:50.106Z"
       }
     },
-    "solved": 18,
-    "star1": 18,
+    "solved": 19,
+    "star1": 19,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
