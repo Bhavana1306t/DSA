@@ -17,12 +17,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0242-valid-anagram) |
 ## String
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0242-valid-anagram) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -46,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
