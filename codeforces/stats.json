@@ -2,7 +2,7 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 4,
+    "newbie": 5,
     "shas": {
       "1676_B - Равенство конфет": {
         "category": "newbie",
@@ -17,11 +17,15 @@
         "rating": 800
       },
       "2185_B - Префиксный максимум": {
+        "category": "newbie",
+        "rating": 800
+      },
+      "1472_A - Открытки для друзей": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 4,
+    "solved": 5,
     "specialist": 0
   }
 }
