@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0136-single-number) |
 | [0283-move-zeroes](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0283-move-zeroes) |
+| [0713-subarray-product-less-than-k](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 ## Hash Table
@@ -58,4 +59,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0048-rotate-image) |
+## Binary Search
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0713-subarray-product-less-than-k) |
+## Sliding Window
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0713-subarray-product-less-than-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
