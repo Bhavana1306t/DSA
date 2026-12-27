@@ -2,8 +2,12 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 5,
+    "newbie": 6,
     "shas": {
+      "1472_A - Открытки для друзей": {
+        "category": "newbie",
+        "rating": 800
+      },
       "1676_B - Равенство конфет": {
         "category": "newbie",
         "rating": 800
@@ -20,12 +24,12 @@
         "category": "newbie",
         "rating": 800
       },
-      "1472_A - Открытки для друзей": {
+      "1729_A - Два лифта": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 5,
+    "solved": 6,
     "specialist": 0
   }
 }
