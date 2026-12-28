@@ -71,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0713-subarray-product-less-than-k) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
