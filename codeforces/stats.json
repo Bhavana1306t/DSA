@@ -2,13 +2,17 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 6,
+    "newbie": 7,
     "shas": {
       "1472_A - Открытки для друзей": {
         "category": "newbie",
         "rating": 800
       },
       "1676_B - Равенство конфет": {
+        "category": "newbie",
+        "rating": 800
+      },
+      "1729_A - Два лифта": {
         "category": "newbie",
         "rating": 800
       },
@@ -24,12 +28,12 @@
         "category": "newbie",
         "rating": 800
       },
-      "1729_A - Два лифта": {
+      "1971_B - Различные строки": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 6,
+    "solved": 7,
     "specialist": 0
   }
 }
