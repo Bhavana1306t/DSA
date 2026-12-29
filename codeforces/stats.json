@@ -2,7 +2,7 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 9,
+    "newbie": 10,
     "shas": {
       "1472_A - Открытки для друзей": {
         "category": "newbie",
@@ -37,11 +37,15 @@
         "rating": "Unrated"
       },
       "2301_B - Соревнование по поеданию": {
+        "category": "newbie",
+        "rating": "Unrated"
+      },
+      "2301_C - Изучаем побитовые операции": {
         "rating": "Unrated",
         "category": "newbie"
       }
     },
-    "solved": 9,
+    "solved": 10,
     "specialist": 0
   }
 }
