@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0048-rotate-image) |
+| [0670-maximum-swap](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0670-maximum-swap) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 ## Matrix
 |  |
@@ -75,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0083-remove-duplicates-from-sorted-list) |
+## Greedy
+|  |
+| ------- |
+| [0670-maximum-swap](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0670-maximum-swap) |
 <!---LeetCode Topics End-->
