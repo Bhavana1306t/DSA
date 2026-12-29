@@ -2,7 +2,7 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 8,
+    "newbie": 9,
     "shas": {
       "1472_A - Открытки для друзей": {
         "category": "newbie",
@@ -33,11 +33,15 @@
         "rating": 800
       },
       "2301_A - Игра со стиранием": {
+        "category": "newbie",
+        "rating": "Unrated"
+      },
+      "2301_B - Соревнование по поеданию": {
         "rating": "Unrated",
         "category": "newbie"
       }
     },
-    "solved": 8,
+    "solved": 9,
     "specialist": 0
   }
 }
