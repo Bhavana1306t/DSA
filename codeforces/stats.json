@@ -2,7 +2,7 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 7,
+    "newbie": 8,
     "shas": {
       "1472_A - Открытки для друзей": {
         "category": "newbie",
@@ -20,6 +20,10 @@
         "category": "newbie",
         "rating": 800
       },
+      "1971_B - Различные строки": {
+        "category": "newbie",
+        "rating": 800
+      },
       "2094_A - Триппи Троппи": {
         "category": "newbie",
         "rating": 800
@@ -28,12 +32,12 @@
         "category": "newbie",
         "rating": 800
       },
-      "1971_B - Различные строки": {
-        "rating": 800,
+      "2301_A - Игра со стиранием": {
+        "rating": "Unrated",
         "category": "newbie"
       }
     },
-    "solved": 7,
+    "solved": 8,
     "specialist": 0
   }
 }
