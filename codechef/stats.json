@@ -118,6 +118,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "S02E10 - S02E10": {
+        "category": "star1",
+        "date": "2026-12-28T09:24:31.152Z",
+        "difficulty": "Difficulty:1230",
+        "displayText": "Difficulty:1230",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "SHOOTSTREAK - SHOOTSTREAK": {
         "category": "star1",
         "date": "2026-12-23T14:57:43.220Z",
@@ -172,18 +181,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "S02E10 - S02E10": {
-        "difficulty": "Difficulty:1230",
+      "SHORTYR - SHORTYR": {
+        "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty:1230",
-        "date": "2026-12-28T09:24:31.152Z"
+        "displayText": "Beginner",
+        "date": "2026-12-30T14:44:33.141Z"
       }
     },
-    "solved": 20,
-    "star1": 20,
+    "solved": 21,
+    "star1": 21,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
