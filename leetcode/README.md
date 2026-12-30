@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0242-valid-anagram) |
+| [0415-add-strings](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0415-add-strings) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0415-add-strings) |
 | [0735-asteroid-collision](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 ## Two Pointers
 |  |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0048-rotate-image) |
+| [0415-add-strings](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0415-add-strings) |
 | [0670-maximum-swap](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0670-maximum-swap) |
 | [1031-add-to-array-form-of-integer](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/1031-add-to-array-form-of-integer) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
