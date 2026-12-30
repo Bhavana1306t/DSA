@@ -46,6 +46,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "DBLSCAN - DBLSCAN": {
+        "category": "star1",
+        "date": "2026-12-30T14:47:17.048Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "DISRUN - DISRUN": {
         "category": "star1",
         "date": "2026-12-21T14:28:11.747Z",
@@ -190,18 +199,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "DBLSCAN - DBLSCAN": {
+      "BONUSQ - BONUSQ": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-30T14:47:17.048Z"
+        "date": "2026-12-30T15:03:00.173Z"
       }
     },
-    "solved": 22,
-    "star1": 22,
+    "solved": 23,
+    "star1": 23,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
