@@ -19,6 +19,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "BONUSQ - BONUSQ": {
+        "category": "star1",
+        "date": "2026-12-30T15:03:00.173Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "BROKENKEYS - BROKENKEYS": {
         "category": "star1",
         "date": "2026-12-23T15:20:38.944Z",
@@ -199,18 +208,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "BONUSQ - BONUSQ": {
-        "difficulty": "Beginner",
+      "IDESM - Welcome to the CodeChef AI Tutor": {
+        "difficulty": "Difficulty:231",
         "rating": null,
         "stars": "1★",
-        "tier": "1★ Beginner Level",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-30T15:03:00.173Z"
+        "displayText": "Difficulty:231",
+        "date": "2026-12-31T15:09:18.411Z"
       }
     },
-    "solved": 23,
-    "star1": 23,
+    "solved": 24,
+    "star1": 24,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
