@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0283-move-zeroes) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0735-asteroid-collision) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0242-valid-anagram) |
 ## String
 |  |
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0242-valid-anagram) |
 ## Math
 |  |
