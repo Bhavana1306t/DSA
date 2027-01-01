@@ -91,6 +91,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "IDESM - Welcome to the CodeChef AI Tutor": {
+        "category": "star1",
+        "date": "2026-12-31T15:09:18.411Z",
+        "difficulty": "Difficulty:231",
+        "displayText": "Difficulty:231",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "MIDMATCH - MIDMATCH": {
         "category": "star1",
         "date": "2026-12-21T15:00:21.452Z",
@@ -208,18 +217,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "IDESM - Welcome to the CodeChef AI Tutor": {
-        "difficulty": "Difficulty:231",
+      "FARAWAY - FARAWAY": {
+        "difficulty": "Difficulty:1090",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty:231",
-        "date": "2026-12-31T15:09:18.411Z"
+        "displayText": "Difficulty:1090",
+        "date": "2027-01-01T06:56:39.133Z"
       }
     },
-    "solved": 24,
-    "star1": 24,
+    "solved": 25,
+    "star1": 25,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
