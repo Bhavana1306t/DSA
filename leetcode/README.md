@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0049-group-anagrams) |
+| [0202-happy-number](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0242-valid-anagram) |
 ## String
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0125-valid-palindrome) |
+| [0202-happy-number](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0283-move-zeroes) |
 ## Sorting
 |  |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0048-rotate-image) |
+| [0202-happy-number](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0202-happy-number) |
 | [0415-add-strings](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0415-add-strings) |
 | [0670-maximum-swap](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0670-maximum-swap) |
 | [1031-add-to-array-form-of-integer](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/1031-add-to-array-form-of-integer) |
@@ -88,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0670-maximum-swap](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0670-maximum-swap) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Bhavana1306t/DSA/tree/master/LeetCode/0202-happy-number) |
 <!---LeetCode Topics End-->
