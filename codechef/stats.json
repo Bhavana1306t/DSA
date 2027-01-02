@@ -82,6 +82,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "FARAWAY - FARAWAY": {
+        "category": "star1",
+        "date": "2027-01-01T06:56:39.133Z",
+        "difficulty": "Difficulty:1090",
+        "displayText": "Difficulty:1090",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "FRIMEET - FRIMEET": {
         "category": "star1",
         "date": "2026-12-22T08:56:11.673Z",
@@ -217,18 +226,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "FARAWAY - FARAWAY": {
-        "difficulty": "Difficulty:1090",
+      "GDTURN - Welcome to the CodeChef AI Tutor": {
+        "difficulty": "Difficulty:238",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty:1090",
-        "date": "2027-01-01T06:56:39.133Z"
+        "displayText": "Difficulty:238",
+        "date": "2027-01-02T09:04:58.461Z"
       }
     },
-    "solved": 25,
-    "star1": 25,
+    "solved": 26,
+    "star1": 26,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
